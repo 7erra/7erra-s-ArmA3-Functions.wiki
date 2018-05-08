@@ -5,7 +5,7 @@
 	Params:
 		1 - OBJECT: Object of which the bounding box should be returned
 		or
-		1 - ARRAY: Bounding box of an object in format [[x1,y1,z1],[x2,y2,z2]]
+		1 - ARRAY: Bounding box of an object in format `[[x1,y1,z1],[x2,y2,z2]]`
 	Returns: ARRAY
 */
 
